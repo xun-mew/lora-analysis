@@ -1,0 +1,10 @@
+# Analysis outputs (large, regenerable by re-running scripts)
+figures/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
